@@ -91,7 +91,7 @@ The analysis provides insights into customer preferences and purchasing behavior
 ## ▶️ How to Run the Project
 
 1. Clone this repository:
-git clone <repository-link>
+git clone <https://github.com/Rachana-TM/CodeAlpha_Task2>
 
 2. Install required libraries:
 pip install pandas numpy matplotlib seaborn jupyter
