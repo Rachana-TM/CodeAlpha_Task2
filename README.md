@@ -32,6 +32,7 @@ The analysis includes data cleaning, handling missing values, statistical analys
 ---
 
 ## 📂 Project Structure
+
 CodeAlpha_Task2/
 │
 ├── CodeAlpha_Task2_Customer_Retention_Analysis.ipynb
