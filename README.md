@@ -37,10 +37,6 @@ CodeAlpha_Task2/
 │
 ├── CodeAlpha_Task2_Customer_Retention_Analysis.ipynb
 ├── README.md
-└── screenshots/
-├── visualization1.png
-└── visualization2.png
----
 
 ---
 
